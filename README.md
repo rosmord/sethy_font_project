@@ -32,13 +32,20 @@ A sign will be made of strokes (technically, `svg:path`). Only one line-width wi
 
 #### Font style ?
 
-This is somehow a problem. I don't believe too much in a *neutral* hieroglyphic font which would fit all time-period. At the same time, I understand that some users of JSesh find some of the current signs too peculiar. Some font designers, and in particular the earliest ones, with the Theinhardt font, chose Saite examples, which are a relatively good middle ground. In a completely unscientific attitude, I would tend to choose New Kingdom signs as a basis. In any case, for the **main** font, the signs characteristics should be chosen in order to be as *typical* as possible.
+This is somehow a problem. Defining a *neutral* hieroglyphic font which would fit all time-period is somehow tricky: you always end up taking the signs from a source or another. At the same time, I understand that some users of JSesh find some of the current signs too peculiar. Some font designers, and in particular the earliest ones, with the Theinhardt font, chose Saite examples, which are a relatively good middle ground - they are late, but those Saite draughtsman. In a completely unscientific attitude, I would tend to choose New Kingdom signs as a basis.
 
 It also means that taking an actual glyph occurrence as the basis for drawing a sign is possible, but that the final font signs will probably be somehow artificial, with irrelevant details *removed* from the drawing.
 
 One might also consider providing secondary fonts, more rooted in a time-frame (old/middle/new-kingdom, late-period, Ptolemaic and Roman) ;
 They would be stored in different folders.
 
+An example of the problems in the search of typical signs:
+
+![E34](signs/E/E34.svg)
+
+This is a E34 sign from KV 17 (Sethy I). It's absolutely the normal shape for E34 in the Ramesside period and after. However, it has a “sethian” forked tail, which is quite different from the Middle Kingdom sign.
+
+I have expressed [elsewhere](https://jsesh.qenherkhopeshef.org/news/news20201125) my opinion that sign encoding should ideally be explicit about the **encoder's** intention. This would require a different encoding scheme - and some help from the encoding software.
 
 ### (Future) Content
 
@@ -76,8 +83,6 @@ Now, there are a number of questions:
 - the detailled rendering of the apron is not useful in a font, and we might even end up on discussions about sign variants with diffenrent kinds of aprons. So it might be better to limit the details.
 - the actual, final sign will have thicker lines. How will they behave?
 
-
-
 I'm experimenting with the current eye shape, anyway. I may end up changing it. You see the result below. I have made a streamlined sign drawing, cleaning up a bit the existing sign, and 
 tested it with various stroke widths. Among the changes, note the eyeball, and the hear. 
 
@@ -85,6 +90,19 @@ I have simplified the drawing in some areas and moved the lines a little bit to 
 
 I think that for a font, the sizes of both hands should probably be the same. Another question might also be the hand gestures. There are variations in A1 (but this brings us to my [post about sign encoding](https://jsesh.qenherkhopeshef.org/fr/news/news20201125)).
 
-
 ![A1 proposal](https://raw.githubusercontent.com/rosmord/sethy_font_project/main/facsimile/kv17/rosmorduc_1/A1.svg)
 
+
+## Possible sources
+
+Unfinished tombs with their preliminary drawings are a very good base for creating a font. The signs are both clear and without superfluous elements.
+
+Hence, we think of using:
+
+- Hornung E. Das Grab des Haremhab im Tal der Könige. 1971
+- Davis, T. The tombs of Harmhabi and Touatânkhamanou, 1912
+- really out of period, but with really nice signs: Meir V, tomb A, n°2 (Pepiankh, his good name: Heny the black)
+
+Other sources:
+
+- Piankoff, Chapelles de Tout-ankh-amon, pl. XIIIb (for instance). Nice "iw" bubale sign; pl. VI
